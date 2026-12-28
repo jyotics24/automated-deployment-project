@@ -1,12 +1,12 @@
-
+```groovy
 pipeline {
     agent any
 
     parameters {
         string(
             name: 'EC2_PUBLIC_IP',
-            defaultValue: '',
-            description: 'AWS EC2 public IP address. Leave empty to skip deployment.'
+            defaultValue: '3.88.45.186',
+            description: 'AWS EC2 public IP address.'
         )
     }
 
@@ -135,3 +135,4 @@ pipeline {
         }
     }
 }
+```
