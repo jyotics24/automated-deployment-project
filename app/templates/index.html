@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated Deployment Project</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>DevOps Project</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#technology">Technology</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <p class="tag">DEVOPS AUTOMATION PROJECT</p>
+        <h1>Automated Application Deployment</h1>
+        <p>Building and deploying applications using Jenkins, Docker,
+           Terraform and AWS EC2.</p>
+        <a href="#technology" class="btn">Explore Technologies</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+        <p>This project demonstrates an automated CI/CD pipeline.
+           Code changes are tested, containerized and deployed
+           automatically to AWS EC2 using Jenkins.</p>
+    </section>
+
+    <section class="technology" id="technology">
+        <h2>Technology Stack</h2>
+        <div class="cards">
+            <div class="card">GitHub</div>
+            <div class="card">Jenkins</div>
+            <div class="card">Docker</div>
+            <div class="card">Terraform</div>
+            <div class="card">AWS EC2</div>
+            <div class="card">Python Flask</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Automated Deployment Project | DevOps CI/CD</p>
+    </footer>
+
+</body>
+</html>
